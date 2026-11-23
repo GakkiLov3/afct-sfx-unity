@@ -1,6 +1,6 @@
 # AFCT SFX Lab — Unity port contract (v0.1)
 
-The web app in `/Users/gyk/GitHubProjects/game-sfx-generator-web` is the source of truth for
+The web app in `~/GitHubProjects/game-sfx-generator-web` is the source of truth for
 sound. This package re-implements the same engine in C# so the Editor can generate, preview and
 export sounds without a browser.
 
