@@ -4,7 +4,7 @@ Generate retro and cinematic game sound effects inside the Unity Editor. Pick a 
 with the parameter synth and the FX rack, audition it, and write a 16-bit WAV straight into your
 project with sensible import settings already applied.
 
-This is the Unity counterpart of [AFCT SFX Lab for the web](https://sonettogu14.github.io/afct-sfx-lab/).
+This is the Unity counterpart of [AFCT SFX Lab for the web](https://gakkilov3.github.io/afct-sfx-lab/).
 Both run the same engine: the sfxr parameter synth, eight footstep terrain models, and a six-stage
 FX rack. Golden fixtures generated from the web engine keep the two implementations in sync.
 
@@ -13,7 +13,7 @@ FX rack. Golden fixtures generated from the web engine keep the two implementati
 Package Manager ▸ Add package from git URL:
 
 ```
-https://github.com/SonettoGu14/afct-sfx-unity.git
+https://github.com/GakkiLov3/afct-sfx-unity.git
 ```
 
 Or, for local development, add a relative path to `Packages/manifest.json`:
